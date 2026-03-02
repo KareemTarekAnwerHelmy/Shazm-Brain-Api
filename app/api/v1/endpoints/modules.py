@@ -1,0 +1,32 @@
+from typing import Any, List
+from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy.orm import Session
+
+from app import models
+from app.api import deps
+
+router = APIRouter()
+
+@router.get("/", response_model=List[Any])
+def get_modules(
+    db: Session = Depends(deps.get_db),
+    current_user: models.User = Depends(deps.get_current_active_user),
+) -> Any:
+    """
+    Retrieve all system modules and their status
+    """
+    return db.query(models.SystemModule).all()
+
+@router.get("/{module_name}", response_model=Any)
+def get_module_by_name(
+    module_name: str,
+    db: Session = Depends(deps.get_db),
+    current_user: models.User = Depends(deps.get_current_active_user),
+) -> Any:
+    """
+    Get status for a specific module
+    """
+    module = db.query(models.SystemModule).filter(models.SystemModule.name == module_name).first()
+    if not module:
+        raise HTTPException(status_code=404, detail="Module not found")
+    return module
