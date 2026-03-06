@@ -1,28 +1,29 @@
-from typing import Any, List
+from typing import List
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
 from app import models
 from app.api import deps
+from app.schemas.system_module import SystemModuleSchema
 
 router = APIRouter()
 
-@router.get("/", response_model=List[Any])
+@router.get("/", response_model=List[SystemModuleSchema])
 def get_modules(
     db: Session = Depends(deps.get_db),
     current_user: models.User = Depends(deps.get_current_active_user),
-) -> Any:
+) -> List[SystemModuleSchema]:
     """
     Retrieve all system modules and their status
     """
     return db.query(models.SystemModule).all()
 
-@router.get("/{module_name}", response_model=Any)
+@router.get("/{module_name}", response_model=SystemModuleSchema)
 def get_module_by_name(
     module_name: str,
     db: Session = Depends(deps.get_db),
     current_user: models.User = Depends(deps.get_current_active_user),
-) -> Any:
+) -> SystemModuleSchema:
     """
     Get status for a specific module
     """

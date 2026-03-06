@@ -19,5 +19,6 @@ class Client(Base):
     
     last_active_at = Column(DateTime(timezone=True), nullable=True)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
-
+ 
     reports = relationship("Report", back_populates="client", cascade="all, delete-orphan")
+    documents = relationship("Document", back_populates="client", cascade="all, delete-orphan")

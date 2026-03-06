@@ -1,0 +1,29 @@
+nohup: ignoring input
+/var/www/shazm/api/venv/lib/python3.12/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+/var/www/shazm/api/app/api/v1/endpoints/analysis.py:8: FutureWarning: 
+
+All support for the `google.generativeai` package has ended. It will no longer be receiving 
+updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+See README for more details:
+
+https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+  import google.generativeai as genai
+INFO:     Started server process [3707583]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard?client_id=7d23e682-eec5-43f2-a75f-995acedd5eef HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard?client_id=57b6850c-e459-4b6d-9b63-cdbea849783e HTTP/1.0" 200 OK
+Gemini API error: 400: This document appears to be a professional Resume/CV for Abdullah Salah, a Software Engineer. It outlines his personal background, educational history, technical skills, work experience, and project portfolio. Since it does not contain legal obligations, binding terms, or signatures, it cannot be analyzed as a legal contract.
+INFO:     5.31.180.151:0 - "POST /api/v1/analysis/analyze HTTP/1.0" 500 Internal Server Error
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard?client_id=57b6850c-e459-4b6d-9b63-cdbea849783e HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard?client_id=57b6850c-e459-4b6d-9b63-cdbea849783e&document_id=dffe46f4-9eb1-4a08-a9e4-5e7bd1380999 HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard?client_id=57b6850c-e459-4b6d-9b63-cdbea849783e&document_id=c63606df-d776-49e0-b285-0785120ab8a4 HTTP/1.0" 200 OK
+INFO:     59.8.173.217:40438 - "GET / HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/modules/Adviser%20Brain HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/modules/Marketing%20Brain HTTP/1.0" 200 OK
+INFO:     5.31.180.151:0 - "GET /api/v1/legal/dashboard HTTP/1.0" 200 OK

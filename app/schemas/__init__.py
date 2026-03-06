@@ -8,6 +8,8 @@ from .generator import (
     GeneratedImageCreate, 
     WebhookRequest
 )
+from . import setting
+from .user import User, UserCreate, UserUpdate
 
 class Token(BaseModel):
     access_token: str

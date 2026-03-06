@@ -18,7 +18,10 @@ class GenerationJob(Base):
     created_at = Column(DateTime(timezone=True), server_default=func.now())
     completed_at = Column(DateTime(timezone=True), nullable=True)
 
+    user_id = Column(Integer, ForeignKey("users.id", ondelete="CASCADE"), nullable=True)
+
     images = relationship("GeneratedImage", back_populates="job", cascade="all, delete-orphan")
+    user = relationship("User", back_populates="generation_jobs")
 
 class GeneratedImage(Base):
     __tablename__ = "generated_images"

@@ -1,0 +1,195 @@
+nohup: ignoring input
+npm warn config init.module Use `--init-module` instead.
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0
+
+
+  VITE v7.3.1  ready in 160 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://168.231.109.195:5173/
+  ➜  Network: http://172.18.0.1:5173/
+  ➜  Network: http://172.19.0.1:5173/
+  ➜  Network: http://172.17.0.1:5173/
+8:29:50 PM [vite] http proxy error: /api/v1/auth/login
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:29:58 PM [vite] http proxy error: /api/v1/auth/login
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:30:27 PM [vite] http proxy error: /api/v1/auth/login
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:30:29 PM [vite] http proxy error: /api/v1/auth/login
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:30:29 PM [vite] http proxy error: /api/v1/auth/login
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:32:59 PM [vite] (client) hmr update /src/layouts/MainLayout.tsx, /src/index.css
+8:34:55 PM [vite] (client) hmr update /src/pages/auth/Login.tsx, /src/index.css
+8:35:40 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+8:45:34 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx
+8:45:34 PM [vite] Internal server error: Transform failed with 1 error:
+/opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:44: ERROR: The character ">" is not valid inside a JSX element
+  Plugin: vite:esbuild
+  File: /opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:0
+  
+  The character ">" is not valid inside a JSX element
+  169 |                                      {aiStatuses.map((status, idx) =>
+  170 |                  <div key={idx} className="h-6 text-slate-400 font-mono text-sm whitespace-nowrap">
+  171 |                                              > {status}
+      |                                              ^
+  172 |                                          </div>
+  173 |                  )}
+  
+      at failureErrorWithLog (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:1467:15)
+      at /opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:508:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+8:45:50 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+/opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:44: ERROR: The character ">" is not valid inside a JSX element
+  Plugin: vite:esbuild
+  File: /opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:0
+  
+  The character ">" is not valid inside a JSX element
+  169 |                                      {aiStatuses.map((status, idx) =>
+  170 |                  <div key={idx} className="h-6 text-slate-400 font-mono text-sm whitespace-nowrap">
+  171 |                                              > {status}
+      |                                              ^
+  172 |                                          </div>
+  173 |                  )}
+  
+8:45:51 PM [vite] Internal server error: Transform failed with 1 error:
+/opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:44: ERROR: The character ">" is not valid inside a JSX element
+  Plugin: vite:esbuild
+  File: /opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:171:0
+  
+  The character ">" is not valid inside a JSX element
+  169 |                                      {aiStatuses.map((status, idx) =>
+  170 |                  <div key={idx} className="h-6 text-slate-400 font-mono text-sm whitespace-nowrap">
+  171 |                                              > {status}
+      |                                              ^
+  172 |                                          </div>
+  173 |                  )}
+  
+      at failureErrorWithLog (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:1467:15)
+      at /opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/opt/shazm-brain/frontend/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:508:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+8:46:22 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx
+8:49:01 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx
+8:49:13 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx
+10:25:12 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx
+10:25:12 PM [vite] Internal server error: /opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (400:28)
+
+  398 |
+  399 |                                         </div>
+> 400 |                             </div>
+      |                             ^
+  401 |                             </div>
+  402 |
+  403 |                             {/* Footer Actions */}
+  Plugin: vite:react-babel
+  File: /opt/shazm-brain/frontend/src/components/legal/NewAnalysisModal.tsx:400:28
+  398 |  
+  399 |                                          </div>
+  400 |                              </div>
+      |                              ^
+  401 |                              </div>
+  402 |  
+      at constructor (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4742:18)
+      at TypeScriptParserMixin.jsxParseElement (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10831:21)
+      at /opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9775:39
+      at TypeScriptParserMixin.tryParse (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9775:18)
+      at /opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10800:39
+      at TypeScriptParserMixin.allowInAnd (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10800:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:12493:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11675:28)
+      at TypeScriptParserMixin.parseExprAtom (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11331:23)
+      at TypeScriptParserMixin.parseExprAtom (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOpBaseRightExpr (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10986:34)
+      at TypeScriptParserMixin.parseExprOpRightExpr (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10981:21)
+      at TypeScriptParserMixin.parseExprOp (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10947:27)
+      at TypeScriptParserMixin.parseExprOp (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9306:18)
+      at TypeScriptParserMixin.parseExprOp (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10953:21)
+      at TypeScriptParserMixin.parseExprOp (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9306:18)
+      at TypeScriptParserMixin.parseExprOps (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10908:17)
+      at TypeScriptParserMixin.parseMaybeConditional (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:9786:20)
+      at TypeScriptParserMixin.parseExpressionBase (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10784:23)
+      at /opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:12426:12)
+      at TypeScriptParserMixin.parseExpression (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:10780:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseElementAt (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4711:36)
+      at TypeScriptParserMixin.jsxParseElementAt (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElementAt (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElementAt (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4698:32)
+      at TypeScriptParserMixin.jsxParseElement (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/opt/shazm-brain/frontend/node_modules/@babel/parser/lib/index.js:11081:23)
+Vim: Warning: Output is not to a terminal
+Vim: Warning: Input is not from a terminal
+[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;24r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?2004l[>4;m[?2004h[>4;2m[?25l[24;1H<frontend/node_modules/@babel/parser/lib/index.js"[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m<odules/@babel/parser/lib/index.js" 14582L, 512056B[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[1;1H[31m'use strict'[m;[?2004l[>4;m[?2004h[>4;2m
+
+[32mObject[m.defineProperty(exports, [31m'__esModule'[m, [36m{[m
+  value: [31mtrue[m
+[36m}[m);[?2004l[>4;m[?2004h[>4;2m
+[36mfunction[m _objectWithoutPropertiesLoose(r, e) [36m{[m
+  [38;5;130mif[m ([38;5;130mnull[m == r) [38;5;130mreturn[m [36m{}[m;[?2004l[>4;m[?2004h[>4;2m
+  [36mvar[m t = [36m{}[m;[?2004l[>4;m[?2004h[>4;2m
+  [38;5;130mfor[m ([36mvar[m n [38;5;130min[m r) [38;5;130mif[m ([36m{}[m.hasOwnProperty.call(r, n)) [36m{[m
+    [38;5;130mif[m (-[31m1[m !== e.indexOf(n)) [38;5;130mcontinue[m;[?2004l[>4;m[?2004h[>4;2m
+    t[36m[[mn[36m][m = r[36m[[mn[36m][m;
+  [36m}[m
+  [38;5;130mreturn[m t;
+[36m}[m
+[38;5;130mclass[m Position [36m{[?2004l[>4;m[?2004h[>4;2m[m
+  constructor(line, col, index) [36m{
+[m    [36mthis[m.line = void [31m0[m;
+    [36mthis[m.column = void [31m0[m;[?2004l[>4;m[?2004h[>4;2m
+    [36mthis[m.index = void [31m0[m;
+    [36mthis[m.line = line;[?2004l[>4;m[?2004h[>4;2m
+    [36mthis[m.column = col;
+    [36mthis[m.index = index;
+  [36m}[m[24;63H1,1[11CTop[1;1H[?25h[?4m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[?2004l[>4;m[?2004h[>4;2m[24;1H[?2004l[>4;m[?1004l[?2004l[?1l>[?1049l[23;0;0t[>4;mVim: Error reading input, exiting...
+Vim: Finished.
+[24;1H[23;2t[23;1t
+
+Could not open index.js in the editor.
+The editor process exited with an error: (code 1).
+
+10:28:16 PM [vite] (client) hmr update /src/index.css, /src/components/legal/NewAnalysisModal.tsx

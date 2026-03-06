@@ -7,3 +7,4 @@ from .client import Client
 from .report import Report
 from .system_module import SystemModule
 from .generator import GenerationJob, GeneratedImage
+from .system_setting import SystemSetting

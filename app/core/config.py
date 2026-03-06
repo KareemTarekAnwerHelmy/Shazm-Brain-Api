@@ -15,6 +15,9 @@ class Settings(BaseSettings):
     # n8n Webhook
     N8N_WEBHOOK_URL: str
 
+    # Gemini API
+    GEMINI_API_KEY: str
+
     model_config = {
         "env_file": ".env",
         "case_sensitive": True
